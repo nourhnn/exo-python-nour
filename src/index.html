@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KickStore | E-commerce Sneakers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">KickStore</div>
+    <nav>
+      <a href="#nouveautes">Nouveautés</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#about">À propos</a>
+    </nav>
+    <button class="cart-btn" id="open-cart" aria-label="Ouvrir le panier">🛒 <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="nouveautes">
+      <div>
+        <p class="eyebrow">NOUVELLE COLLECTION</p>
+        <h1>Les baskets qui font la diff.</h1>
+        <p>Découvre notre sélection premium de sneakers lifestyle et performance.</p>
+        <a href="#catalogue" class="cta">Voir le catalogue</a>
+      </div>
+      <div class="hero-card">
+        <h3>Offre du jour</h3>
+        <p>-20% sur la gamme Running avec le code <strong>RUN20</strong>.</p>
+      </div>
+    </section>
+
+    <section class="toolbar" id="catalogue">
+      <h2>Nos baskets</h2>
+      <select id="filter-category" aria-label="Filtrer par catégorie">
+        <option value="all">Toutes</option>
+        <option value="lifestyle">Lifestyle</option>
+        <option value="running">Running</option>
+        <option value="basketball">Basketball</option>
+      </select>
+    </section>
+
+    <section class="products" id="products-list"></section>
+  </main>
+
+  <aside class="cart-panel" id="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Ton panier</h3>
+      <button id="close-cart" aria-label="Fermer le panier">✕</button>
+    </div>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <p>Total: <strong id="cart-total">0,00 €</strong></p>
+      <button id="checkout">Passer commande</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <footer id="about">
+    <p>© 2026 KickStore — Front e-commerce de baskets.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
